@@ -3,37 +3,37 @@ const themes = [
     {
         name: "Ocean Breeze",
         color: "#00e5ff",
-        image: "images/ocean.jpg"
+        image: "ocean.jpg"
     },
 
     {
         name: "Sunset Glow",
         color: "#ff4b6e",
-        image: "images/sunset.jpg"
+        image: "sunset.jpg"
     },
 
     {
         name: "Purple Dream",
         color: "#d9a7ff",
-        image: "images/purple.jpg"
+        image: "purple.jpg"
     },
 
     {
         name: "Fresh Nature",
         color: "#7cffb2",
-        image: "images/nature.jpg"
+        image: "nature.jpg"
     },
 
     {
         name: "Golden Hour",
         color: "#ffb700",
-        image: "images/golden.jpg"
+        image: "golden.jpg"
     },
 
     {
         name: "Midnight Sky",
         color: "#8ca9d8",
-        image: "images/midnight.jpg"
+        image: "midnight.jpg"
     }
 
 ];
